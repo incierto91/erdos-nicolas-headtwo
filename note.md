@@ -33,7 +33,7 @@ Depth-two Erdős–Nicolas numbers are exactly the numbers of abundancy $2+1/p(n
 
 ## 5. Reproducibility
 
-`run_all.sh` rebuilds the evidence ($n\le10^9$ by default, $10^{10}$ with `--full`); `run_lean.sh` checks the Lean file (no `sorry`, no `native_decide`). Repository: <https://github.com/incierto91/erdos-nicolas-headtwo>. Zenodo DOI: pending.
+`run_all.sh` rebuilds the evidence ($n\le10^9$ by default, $10^{10}$ with `--full`); `run_lean.sh` checks the Lean file (no `sorry`, no `native_decide`). Repository: <https://github.com/incierto91/erdos-nicolas-headtwo>. Zenodo DOI: [https://doi.org/10.5281/zenodo.24634307](https://doi.org/10.5281/zenodo.24634307); concept DOI: [https://doi.org/10.5281/zenodo.24634306](https://doi.org/10.5281/zenodo.24634306).
 
 ## 6. AI-use declaration
 

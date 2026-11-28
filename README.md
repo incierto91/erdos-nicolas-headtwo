@@ -1,5 +1,7 @@
 # Erdős–Nicolas numbers of divisor-depth two, and why evenness is hard
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24634307.svg)](https://doi.org/10.5281/zenodo.24634307)
+
 **Result.** If $p$ is the least prime factor of $n>1$, then $n$ is the sum of all its divisors except the two largest iff $\sigma(n)/n=2+1/p$. So every number of abundancy $5/2$ is an Erdős–Nicolas number ([A194472](https://oeis.org/A194472)), an odd friend of $12$ would be one, and "all Erdős–Nicolas numbers are even" would imply that $12$ has no odd friend (an open problem).
 
 **Method.** $\sum_{i\le\tau-2}d_i=\sigma(n)-n-n/p$; set it equal to $n$. Formalised in Lean 4/Mathlib (`lean/ErdosNicolas.lean`).
@@ -19,4 +21,4 @@
 
 Note: [`note.pdf`](note.pdf). **AI-use statement:** computations, Lean verification, literature search and first drafts were produced with an AI research assistant (Grok Bot) under the author's direction; the author checked the arguments and is responsible for the content.
 
-Author: Mauricio Montiel, ORCID [0009-0007-3344-6243](https://orcid.org/0009-0007-3344-6243). Repository: <https://github.com/incierto91/erdos-nicolas-headtwo>. Zenodo DOI: pending. Code MIT, text CC BY 4.0 (see `LICENSE`).
+Author: Mauricio Montiel, ORCID [0009-0007-3344-6243](https://orcid.org/0009-0007-3344-6243). Repository: <https://github.com/incierto91/erdos-nicolas-headtwo>. Zenodo: [https://doi.org/10.5281/zenodo.24634307](https://doi.org/10.5281/zenodo.24634307) (concept DOI [https://doi.org/10.5281/zenodo.24634306](https://doi.org/10.5281/zenodo.24634306)). Code MIT, text CC BY 4.0 (see `LICENSE`).

@@ -14,3 +14,4 @@ keywords: [Erdős–Nicolas numbers, abundancy, friendly numbers, Lean 4]
 license: MIT
 version: 1.0.0
 date-released: "2026-11-28"
+repository-code: "https://github.com/incierto91/erdos-nicolas-headtwo"

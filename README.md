@@ -19,4 +19,4 @@
 
 Note: [`note.pdf`](note.pdf). **AI-use statement:** computations, Lean verification, literature search and first drafts were produced with an AI research assistant (Grok Bot) under the author's direction; the author checked the arguments and is responsible for the content.
 
-Author: Mauricio Montiel, ORCID [0009-0007-3344-6243](https://orcid.org/0009-0007-3344-6243). Code MIT, text CC BY 4.0 (see `LICENSE`).
+Author: Mauricio Montiel, ORCID [0009-0007-3344-6243](https://orcid.org/0009-0007-3344-6243). Repository: <https://github.com/incierto91/erdos-nicolas-headtwo>. Zenodo DOI: pending. Code MIT, text CC BY 4.0 (see `LICENSE`).

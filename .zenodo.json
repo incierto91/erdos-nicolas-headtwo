@@ -3,10 +3,32 @@
   "upload_type": "publication",
   "publication_type": "technicalnote",
   "description": "<p>If p is the least prime factor of n &gt; 1, then n equals the sum of all its divisors except the two largest if and only if &sigma;(n)/n = 2 + 1/p. Hence every number of abundancy 5/2 is an Erd&#337;s&ndash;Nicolas number (OEIS A194472), an odd friend of 12 would be one, and evenness of all Erd&#337;s&ndash;Nicolas numbers would imply that 12 has no odd friend. Includes a Lean 4/Mathlib formalisation and computations. AI-use statement: computations, Lean verification, literature search and first drafts were produced with an AI research assistant (Grok Bot) under the author's direction; the author checked the arguments and is responsible for the content.</p>",
-  "creators": [{"name": "Montiel, Mauricio", "orcid": "0009-0007-3344-6243"}],
+  "creators": [
+    {
+      "name": "Montiel, Mauricio",
+      "orcid": "0009-0007-3344-6243"
+    }
+  ],
   "license": "cc-by-4.0",
-  "keywords": ["Erdős–Nicolas numbers", "abundancy", "friendly numbers", "Lean 4"],
+  "keywords": [
+    "Erdős–Nicolas numbers",
+    "abundancy",
+    "friendly numbers",
+    "Lean 4"
+  ],
   "access_right": "open",
   "language": "eng",
-  "related_identifiers": [{"identifier": "https://oeis.org/A194472", "relation": "references", "scheme": "url"}]
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/incierto91/erdos-nicolas-headtwo",
+      "relation": "isIdenticalTo",
+      "scheme": "url",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://oeis.org/A194472",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
 }

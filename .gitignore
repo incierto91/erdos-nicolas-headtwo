@@ -2,3 +2,4 @@
 build/
 lean/.lake/
 __pycache__/
+build_note/note.html

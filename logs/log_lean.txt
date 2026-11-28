@@ -1,0 +1,7 @@
+'ErdosNicolas.isEN_of_head_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosNicolas.isEN_of_abundancy_five_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosNicolas.isEN_of_odd_friend_of_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosNicolas.even_of_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosNicolas.isEN_10200236032' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ErdosNicolas.not_isEN_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+no sorry / native_decide / admit

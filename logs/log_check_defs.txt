@@ -1,0 +1,2 @@
+def mismatch count up to 100000 : 0 []
+n<= 2000000 with p*sigma=(2p+1)n: [24] [True]

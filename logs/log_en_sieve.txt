@@ -1,0 +1,20 @@
+PERFECT 6
+PERFECT 28
+PERFECT 496
+PERFECT 8128
+EN 24 head_end_e=2 headcount=2 sigma=60 tau=8
+EN 392448 head_end_e=4 headcount=4 sigma=1210048 tau=72
+EN 2016 head_end_e=6 headcount=5 sigma=6552 tau=36
+EN 8190 head_end_e=6 headcount=5 sigma=26208 tau=48
+EN 1571328 head_end_e=6 headcount=5 sigma=5106816 tau=120
+EN 42336 head_end_e=7 headcount=6 sigma=143640 tau=72
+EN 45864 head_end_e=7 headcount=6 sigma=155610 tau=72
+EN 714240 head_end_e=8 headcount=7 sigma=2553408 tau=120
+PERFECT 33550336
+EN 61900800 head_end_e=10 headcount=8 sigma=227485440 tau=288
+EN 91963648 head_end_e=2 headcount=2 sigma=229909120 tau=144
+EN 211891200 head_end_e=6 headcount=6 sigma=731024640 tau=264
+PROGRESS 64/239 segs (upto ~268435458)
+PROGRESS 128/239 segs (upto ~536870914)
+PROGRESS 192/239 segs (upto ~805306370)
+FINISHED LO=2 HI=1000000000 E=4096 bad=0

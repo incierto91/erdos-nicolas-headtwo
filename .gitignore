@@ -1,0 +1,4 @@
+.venv/
+build/
+lean/.lake/
+__pycache__/

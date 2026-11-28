@@ -1,0 +1,22 @@
+# Erdős–Nicolas numbers of divisor-depth two, and why evenness is hard
+
+**Result.** If $p$ is the least prime factor of $n>1$, then $n$ is the sum of all its divisors except the two largest iff $\sigma(n)/n=2+1/p$. So every number of abundancy $5/2$ is an Erdős–Nicolas number ([A194472](https://oeis.org/A194472)), an odd friend of $12$ would be one, and "all Erdős–Nicolas numbers are even" would imply that $12$ has no odd friend (an open problem).
+
+**Method.** $\sum_{i\le\tau-2}d_i=\sigma(n)-n-n/p$; set it equal to $n$. Formalised in Lean 4/Mathlib (`lean/ErdosNicolas.lean`).
+
+**Evidence.**
+
+| Item | Status |
+|---|---|
+| Head-two theorem, 5/2 and odd 7/3 cases, chain ⇒ even | proved; Lean-verified |
+| Exhaustive search n ≤ 10¹⁰ | exactly the 14 known terms |
+| Search n = N·q (N ≤ 10⁸, q prime unbounded) | nothing new |
+| 27 known terms (≤ 3.3·10³³) | all even, chain condition holds, Zumkeller |
+
+**Novelty.** p = 2 is essentially known (Neder, OEIS A306373). The general statement and the barrier were not found in the sources checked (not a guarantee).
+
+**Reproduce.** `./run_all.sh` (default n ≤ 10⁹, ~1 CPU-min; `--full` for 10¹⁰) · `./run_lean.sh`. Pinned: gcc 14.2.0, Python 3.13.5, numpy 2.5.5, sympy 1.14.0; Lean/Mathlib `v4.37.0-rc1`. `logs/` holds the earlier full 10¹⁰ run and the 10⁸ lift output.
+
+Note: [`note.pdf`](note.pdf). **AI-use statement:** computations, Lean verification, literature search and first drafts were produced with an AI research assistant (Grok Bot) under the author's direction; the author checked the arguments and is responsible for the content.
+
+Author: Mauricio Montiel, ORCID [0009-0007-3344-6243](https://orcid.org/0009-0007-3344-6243). Code MIT, text CC BY 4.0 (see `LICENSE`).

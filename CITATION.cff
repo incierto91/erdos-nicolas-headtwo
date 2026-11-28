@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Erdős–Nicolas numbers of divisor-depth two, and why evenness is hard"
+type: software
+authors:
+  - family-names: Montiel
+    given-names: Mauricio
+    orcid: "https://orcid.org/0009-0007-3344-6243"
+abstract: >-
+  If p is the least prime factor of n, n equals the sum of all divisors except the two largest iff
+  sigma(n)/n = 2 + 1/p. Hence abundancy 5/2 implies Erdős–Nicolas, and evenness of all Erdős–Nicolas
+  numbers would imply that 12 has no odd friend. Lean 4 proof and computations.
+keywords: [Erdős–Nicolas numbers, abundancy, friendly numbers, Lean 4]
+license: MIT
+version: 1.0.0
+date-released: "2026-11-28"

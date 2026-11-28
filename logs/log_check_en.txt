@@ -1,0 +1,1 @@
+EN search up to 1000000000: exactly the 11 known terms 211891200 ...; perfect numbers found: [6, 28, 496, 8128, 33550336]; bad=0

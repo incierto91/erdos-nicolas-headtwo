@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: Montiel
     given-names: Mauricio
+    affiliation: "Independent researcher"
     orcid: "https://orcid.org/0009-0007-3344-6243"
 abstract: >-
   If p is the least prime factor of n, n equals the sum of all divisors except the two largest iff
@@ -23,3 +24,16 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24634306
     description: Concept DOI (always resolves to the latest version)
+preferred-citation:
+  type: article
+  title: "Erdős–Nicolas numbers of divisor-depth two, and why evenness is hard"
+  authors:
+    - family-names: Montiel
+      given-names: Mauricio
+      affiliation: "Independent researcher"
+      orcid: "https://orcid.org/0009-0007-3344-6243"
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.24634307
+  notes: "Preprint"

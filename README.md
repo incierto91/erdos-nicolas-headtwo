@@ -1,6 +1,10 @@
 # Erdős–Nicolas numbers of divisor-depth two, and why evenness is hard
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24634307.svg)](https://doi.org/10.5281/zenodo.24634307)
+Mauricio Montiel, Independent researcher · ORCID [0009-0007-3344-6243](https://orcid.org/0009-0007-3344-6243)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24634307.svg)](https://doi.org/10.5281/zenodo.24634307) · Preprint and code: <https://doi.org/10.5281/zenodo.24634307> (all versions: <https://doi.org/10.5281/zenodo.24634306>) · License: MIT (code), CC BY 4.0 (text)
+
+**How to cite.** Montiel, M. (2026). *Erdős–Nicolas numbers of divisor-depth two, and why evenness is hard* [Preprint]. Zenodo. https://doi.org/10.5281/zenodo.24634307
 
 **Result.** If $p$ is the least prime factor of $n>1$, then $n$ is the sum of all its divisors except the two largest iff $\sigma(n)/n=2+1/p$. So every number of abundancy $5/2$ is an Erdős–Nicolas number ([A194472](https://oeis.org/A194472)), an odd friend of $12$ would be one, and "all Erdős–Nicolas numbers are even" would imply that $12$ has no odd friend (an open problem).
 
@@ -19,6 +23,13 @@
 
 **Reproduce.** `./run_all.sh` (default n ≤ 10⁹, ~1 CPU-min; `--full` for 10¹⁰) · `./run_lean.sh`. Pinned: gcc 14.2.0, Python 3.13.5, numpy 2.5.5, sympy 1.14.0; Lean/Mathlib `v4.37.0-rc1`. `logs/` holds the earlier full 10¹⁰ run and the 10⁸ lift output.
 
-Note: [`note.pdf`](note.pdf). **AI-use statement:** computations, Lean verification, literature search and first drafts were produced with an AI research assistant (Grok Bot) under the author's direction; the author checked the arguments and is responsible for the content.
+Note: [`note.pdf`](note.pdf).
 
-Author: Mauricio Montiel, ORCID [0009-0007-3344-6243](https://orcid.org/0009-0007-3344-6243). Repository: <https://github.com/incierto91/erdos-nicolas-headtwo>. Zenodo: [https://doi.org/10.5281/zenodo.24634307](https://doi.org/10.5281/zenodo.24634307) (concept DOI [https://doi.org/10.5281/zenodo.24634306](https://doi.org/10.5281/zenodo.24634306)). Code MIT, text CC BY 4.0 (see `LICENSE`).
+## License and citation
+
+- Code: MIT. Text (README, note): CC BY 4.0. See `LICENSE` and `LICENSES/`.
+- To cite, use `CITATION.cff` (GitHub's "Cite this repository") or the Zenodo record below.
+
+## Declarations
+
+AI tools were used for the literature search, code, computations, the Lean formalisation and the first draft. The author directed the work, checked the arguments and takes full responsibility for the content.
